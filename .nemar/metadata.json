@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Donovan, Kara M.": {
+      "orcid": "0000-0002-5492-2241"
+    },
+    "Adams, Joshua D.": {},
+    "Park, Ki Yun": {},
+    "Demarest, Phillip": {},
+    "Tan, Gansheng": {
+      "orcid": "0000-0001-8785-9499"
+    },
+    "Willie, Jon T.": {},
+    "Brunner, Peter": {},
+    "Gorlewicz, Jenna L.": {
+      "orcid": "0000-0002-0688-4201"
+    },
+    "Leuthardt, Eric C.": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14563499",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0310917",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001013",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001013",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data accompanying \"Vibrotactile auricular vagus nerve stimulation alters limbic system connectivity in humans: A pilot study\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "17.56 GB (15 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains intracranial EEG (iEEG) recordings accompanying a pilot study of vibrotactile auricular vagus nerve stimulation in humans. The study examined how the stimulation alters functional connectivity within the limbic system. The data are organized in BIDS format and are redistributed from the original Zenodo release.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Vagus Nerve Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055536"
+    },
+    {
+      "term": "auricular stimulation"
+    },
+    {
+      "term": "vibrotactile stimulation"
+    },
+    {
+      "term": "Limbic System",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008032"
+    },
+    {
+      "term": "functional connectivity"
+    }
+  ],
+  "source_hash": "63b9541f8b61083dd127cb6029b62a89142f8191b86df4b0d6a6fec9174c402e"
+}
