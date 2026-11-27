@@ -1,0 +1,14 @@
+{
+  "TaskName": "tavns",
+  "SamplingFrequency": 2000.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 1682.1,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 222,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

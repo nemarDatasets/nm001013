@@ -1,0 +1,32 @@
+{
+  "Name": "Data accompanying \"Vibrotactile auricular vagus nerve stimulation alters limbic system connectivity in humans: A pilot study\"",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Donovan, Kara M.",
+    "Adams, Joshua D.",
+    "Park, Ki Yun",
+    "Demarest, Phillip",
+    "Tan, Gansheng",
+    "Willie, Jon T.",
+    "Brunner, Peter",
+    "Gorlewicz, Jenna L.",
+    "Leuthardt, Eric C."
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Washington University Institutional Review Board prior to enrollment. (europepmc:PMC12121794 (doi:10.1371/journal.pone.0310917))"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/14563499",
+    "https://doi.org/10.1371/journal.pone.0310917"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/14563499",
+      "DOI": "doi:10.5281/zenodo.14563499"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
