@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying \"Vibrotactile auricular vagus nerve stimulation alters limbic system connectivity in humans: A pilot study\"",
-  "description": "Stereotactic EEG (sEEG) recordings from seven epilepsy patients acquired during vibrotactile transcutaneous auricular vagus nerve stimulation (taVNS). Each participant has one continuous recording at 2000 Hz. The data accompany a pilot study examining how auricular vagus nerve stimulation alters limbic system connectivity in humans.",
+  "description": "Stereotactic EEG (sEEG) recordings from seven epilepsy patients collected during vibrotactile transcutaneous auricular vagus nerve stimulation (taVNS). Each participant has one continuous recording sampled at 2000 Hz. The data accompany a pilot study showing that vibrotactile auricular stimulation alters limbic system connectivity in humans.",
+  "methods_description": "Stereotactic EEG was recorded continuously at 2000 Hz from each of seven epilepsy patients during vibrotactile auricular vagus nerve stimulation (task label 'tavns'). The source recordings were written to BrainVision format without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,6 +39,9 @@
       "term": "auricular stimulation"
     },
     {
+      "term": "vibrotactile stimulation"
+    },
+    {
       "term": "Limbic System",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008032"
@@ -46,9 +50,6 @@
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "functional connectivity"
     }
   ],
   "related_identifiers": [
@@ -84,11 +85,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Continuous stereotactic EEG was recorded at 2000 Hz from each of seven epilepsy patients during vibrotactile auricular vagus nerve stimulation (task label tavns). The source recordings were written to BrainVision format without filtering, re-referencing, or resampling.",
-  "source_hash": "caa93bc85e0e75fee9fd8b76334a9d49bc02553a63b38e3e4b4ef750b03b142d"
+  "source_hash": "91966c9a03ebfb812a6f2bca47e022021a7efea7f1af32541f2830879a68b3a4"
 }
